@@ -831,6 +831,6 @@ Distributed under the MIT License. See `LICENSE` file for more information.
 
 ---
 
-**Made with ❤️ by ReadLoud**
+**Made with Notepad++ & VSCode by ReadLoud**
 
 *Untuk keamanan maksimal, selalu gunakan HTTPS di production dan jangan pernah commit file .env ke repository.*
